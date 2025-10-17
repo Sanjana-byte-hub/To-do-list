@@ -1,0 +1,1 @@
+A simple and elegant To-Do List app to help you stay organized. Add, edit, and delete tasks with ease. Your data is stored locally, so it’s fast and private. Built with React and Tailwind CSS, it’s fully responsive and perfect for managing your daily goals on any device.
